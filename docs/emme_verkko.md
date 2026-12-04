@@ -157,6 +157,15 @@ Uusia linkkejä luodessa tulee määrittää linkille linkkityyppi (type), linki
 | #road_part_nr_min      | Pienin tienosan numero linkillä    |
 | #street_name      | Kadun nimi suomeksi    |
 | #traffic_light      | Tosi, jos linkki on lähellä (< 60 m) liikennevaloa. Jos linkin vapaa nopeus on alle 65 km/h, kaistakapasiteetti kerrotaan luvulla 0,9 ja vapaa nopeus luvulla 0,85.    |
+| #ykr_urban_rural      | SYKEn YKR-aineiston kaupunki–maaseutu-luokitus |
+| #lam_aht_car      | LAM-pisteiden henkilöautoliikenteen aamuhuipputunnin (AHT) liikennemäärät |
+| #lam_iht_car      | LAM-pisteiden henkilöautoliikenteen aamuhuipputunnin (IHT) liikennemäärät  |
+| #lam_vrk_car      | LAM-pisteiden henkilöautoliikenteen vuorokausiliikennemäärät |
+| #lam_aht_heavy      | LAM-pisteiden raskaan liikenteen aamuhuipputunnin (AHT) liikennemäärät |
+| #lam_iht_heavy      | LAM-pisteiden raskaan liikenteen aamuhuipputunnin (IHT) liikennemäärät |
+| #lam_vrk_heavy      | LAM-pisteiden päivittäiset raskaiden ajoneuvojen liikennemäärät |
+| #lam_kaista_lkm      | LAM-pisteen kaistojen lukumäärä |
+| #dr_kvl      | Digiroadin vuorokausiliikennemäärät (KVL) |
 
 *✓ = Pakollinen attribuutti, joka tulee määrittää verkkotiedostossa.*
 
