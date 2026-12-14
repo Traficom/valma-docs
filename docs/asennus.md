@@ -6,18 +6,18 @@ title: Käyttöliittymän asennus
 
 # Asennus
 
-Ohjeessa kuvataan Bentleyn OpenPaths EMME -ohjelmiston, VALMA-käyttöliittymän sekä VALMA-mallijärjestelmän asennus.
+Ohjeessa kuvataan Bentleyn OpenPaths EMME -ohjelmiston, Valma-käyttöliittymän sekä Valma-mallijärjestelmän asennus.
 
 Mallijärjestelmää voi käyttää myös ilman käyttöliittymää komentoriviltä. Tästä kerrotaan sivun lopussa sekä [mallijärjestelmän käyttöohjeessa](mallijarjestelman_kaytto.md).
 
 ## EMME-ohjelmiston asennus
 
-VALMA UI -käyttöliittymän käyttö edellyttää EMME‑ohjelmistoa, tunnuksia ja lisenssiä.
+Valma UI -käyttöliittymän käyttö edellyttää EMME‑ohjelmistoa, tunnuksia ja lisenssiä.
 
 Voit hankkia nämä [Bentleyn nettisivuilta](https://www.bentley.com/software/openpaths/).
 - Tarkemmat ohjeet ohjelmiston asentamiseen löydät [täältä](https://docs.bentley.com/LiveContent/web/OpenPaths%20Help-v1/en/GUID-91E9693E-4255-48EE-B011-27E105B8CD57.html).
 
-Mallijärjestelmä on kehitetty **EMME 24** -versiolle ja sen mukana asentuvalle **Python 3.11** -tulkille. VALMA käyttää EMMEn mukana asentuvia Python-kirjastoja, joten muita ohjelmia ei tarvitse asentaa.
+Mallijärjestelmä on kehitetty **EMME 24** -versiolle ja sen mukana asentuvalle **Python 3.11** -tulkille. Valma käyttää EMMEn mukana asentuvia Python-kirjastoja, joten muita ohjelmia ei tarvitse asentaa.
 
 Kun EMME on asennettu ja lisenssi aktivoitu, lisää EMMEn ohjelmat ja Python käyttäjän `PATH`-ympäristömuuttujaan:
 
@@ -30,9 +30,9 @@ Kun EMME on asennettu ja lisenssi aktivoitu, lisää EMMEn ohjelmat ja Python k�
    - `%EMMEPATH%\Python311\Scripts`
 5. Hyväksy muutokset *OK*-painikkeella sekä ympäristömuuttujan muokkausikkunassa että ympäristömuuttujaikkunassa.
 
-## VALMA-käyttöliittymän asennus
+## Valma-käyttöliittymän asennus
 
-Käyttöliittymän asennustiedosto ladataan GitHubista Liikenne- ja viestintävirasto Traficomin valma-ui-repositorion [Releases-sivulta](https://github.com/Traficom/valma-ui/releases). Asennustiedosto on nimeltään `VALMA-x.y.z.Setup.exe`, missä `x.y.z` on käyttöliittymän versionumero (esimerkiksi `VALMA-1.2.6.Setup.exe`). Samalla sivulla on myös zip-versio (`VALMA-win32-x64-x.y.z.zip`). Käyttöliittymällä voidaan käyttää mallijärjestelmän eri versioita, mutta suosittelemme käyttämään uusinta versiota.
+Käyttöliittymän asennustiedosto ladataan GitHubista Liikenne- ja viestintävirasto Traficomin valma-ui-repositorion [Releases-sivulta](https://github.com/Traficom/valma-ui/releases). Asennustiedosto on nimeltään `Valma-x.y.z.Setup.exe`, missä `x.y.z` on käyttöliittymän versionumero (esimerkiksi `Valma-1.2.6.Setup.exe`). Samalla sivulla on myös zip-versio (`Valma-win32-x64-x.y.z.zip`). Käyttöliittymällä voidaan käyttää mallijärjestelmän eri versioita, mutta suosittelemme käyttämään uusinta versiota.
 
 > HUOM: Sovellus asennetaan niin harvoin, että Windows tai selain saattaa varoittaa siitä ja estää asennuksen. Eston voi ohittaa usealla tavalla, ja saatat joutua käyttämään useampaa niistä:
 > - Kun lataat tiedostoa, valitse *Säilytä silti* (Keep anyway), jos selain ei tallenna tiedostoa automaattisesti.
@@ -43,7 +43,17 @@ Sovellus asentuu käyttäjän `AppData`-kansioon: itse sovellus kansioon `AppDat
 
 Kun sovellus käynnistetään ensimmäisen kerran, se yrittää löytää koneelta EMME-asennuksen ja sen Python-tulkin. Jos Python-polkua ei löydy automaattisesti, aseta se projektiasetusten kohtaan *Emme Python v311* (ks. [Mallijärjestelmän käyttö](mallijarjestelman_kaytto.md)). Tulkki on yleensä `%EMMEPATH%\Python311\python.exe`.
 
-## VALMA-mallijärjestelmän asennus
+## Valma-mallijärjestelmän versio
+
+Mallijärjestelmästä on olemassa useita versioita. Versiot sisältävät pieniä muutoksia mallin parametreihin, joten yhdessä projektin kaikissa skenaarioissa tulee olla käytössä sama malliversio.
+
+Malliversioiden numerointi tulostuu malliajon lokotiedostoon. Se noudattaa seuraavaa järjestystä.
+
+Y.Y.*Y*  Pienet muutokset, jotka eivät vaadi käyttäjältä muutoksia malliajoon.
+Y.*Y*.Y  Muutokset, joissa käyttöliittymä tai mallin lähtötiedot on tarpeen päivittää.
+*Y*.Y.Y  Kokonaan uusi malliversio, jolla tuotettavat analyysit poikkeavat merkitsevästi aiemmista versioista.
+
+## Valma-mallijärjestelmän asennus
 
 Mallijärjestelmä koostuu mallijärjestelmän repositorion `Scripts`-kansion Python-skripteistä. Mallijärjestelmän voi asentaa kahdella tavalla.
 
@@ -71,7 +81,7 @@ Komento luo pienen EMME-testiverkon ja ajaa sillä testisijoittelut. Jos komento
 
 ## Käyttö ilman käyttöliittymää
 
-Kokeneet käyttäjät voivat ajaa mallijärjestelmää suoraan komentoriviltä. Asennus tehdään kuten edellä, mutta ilman VALMA-käyttöliittymää. Ajon asetukset annetaan tällöin asetustiedostossa tai komentoriviparametreina (ks. [Mallijärjestelmän käyttö](mallijarjestelman_kaytto.md)).
+Kokeneet käyttäjät voivat ajaa mallijärjestelmää suoraan komentoriviltä. Asennus tehdään kuten edellä, mutta ilman Valma-käyttöliittymää. Ajon asetukset annetaan tällöin asetustiedostossa tai komentoriviparametreina (ks. [Mallijärjestelmän käyttö](mallijarjestelman_kaytto.md)).
 
 Mallijärjestelmää voi ajaa myös ilman EMME-lisenssiä niin sanotulla mock-sijoittelulla, joka lukee valmiiksi lasketut vastusmatriisit sijoittelujen sijaan. Tämä on tarkoitettu vain testaukseen ja kehitystyöhön, eikä se tuota käyttökelpoisia ennusteita.
 

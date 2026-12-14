@@ -6,7 +6,7 @@ sort: 5
 # Malliajojen tulokset
 
 Tulosten tallennuspolku määritellään käyttöliittymän projektiasetuksissa kohdassa projektikansio. Ohjeet projektiasetuksiin löydät [täältä](mallijarjestelman_kaytto.md).
-VALMA-skenaarioajojen eli malliajojen tulokset tallentuvat projektikansion alikansioon, jonka nimi vastaa ajetun skenaarion nimeä. Tulokset ovat tekstitiedostoja sekä matriiseja (.omx). Lisäksi verkkotulokset tallentuvat GeoPackage-tiedostoon, ja sijoittelutulokset jäävät Emme-pankkiin, jossa niitä voi analysoida EMMEn työkaluilla.
+Valma-skenaarioajojen eli malliajojen tulokset tallentuvat projektikansion alikansioon, jonka nimi vastaa ajetun skenaarion nimeä. Tulokset ovat tekstitiedostoja sekä matriiseja (.omx). Lisäksi verkkotulokset tallentuvat GeoPackage-tiedostoon, ja sijoittelutulokset jäävät Emme-pankkiin, jossa niitä voi analysoida EMMEn työkaluilla.
 
 Skenaarion tuloskansioon tallentuvat myös
 - ajon lokitiedosto `<skenaarion nimi>.log`, jossa ovat ajon asetukset, eteneminen, kunkin iteraation kulkutapaosuudet ja konvergenssi sekä varoitukset ja virheet

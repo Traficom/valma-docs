@@ -103,11 +103,11 @@ Kaikki kulkutavat eivät ole käytettävissä kaikissa matkaryhmissä. Esimerkik
 Dokumentaatiossa ja mallin käytössä käytettyjä käsitteitä. Suluissa on englanninkielinen vastine.
 
 - __Aggregointi__ (aggregation) tarkoittaa tietojen yhdistämistä suuremmiksi yksiköiksi, esimerkiksi syöttöalueista sijoittelualueiksi tai alueista kunnittain.
-- __Aliskenaario__ (sub-scenario) on VALMA-skenaarion muunnelma, jolla on oma hintadata ja joka käyttää pääskenaarion kysyntämatriiseja.
+- __Aliskenaario__ (sub-scenario) on Valma-skenaarion muunnelma, jolla on oma hintadata ja joka käyttää pääskenaarion kysyntämatriiseja.
 - __Diskreetti valintamalli__ (discrete choice model) on tilastollinen valintojen malli, jossa yksilö valitsee yhden vaihtoehdon useista erillisistä vaihtoehdoista, esimerkiksi kulkutavan.
-- __EMME__ eli OpenPaths EMME on Bentley Systemsin liikennesuunnitteluohjelmisto, jota VALMA käyttää verkkoihin ja sijoitteluun.
-- __Emme-pankki__ (EMME databank) on Emme-projektin tietokanta. VALMAssa osamalleilla on omat pankkinsa, tai alueelliset osamallit voivat käyttää yhteistä pankkia.
-- __Emme-skenaario__ (EMME scenario) on Emme-pankkiin tallennettu verkko. Ei pidä sekoittaa VALMA-skenaarioon.
+- __EMME__ eli OpenPaths EMME on Bentley Systemsin liikennesuunnitteluohjelmisto, jota Valma käyttää verkkoihin ja sijoitteluun.
+- __Emme-pankki__ (EMME databank) on Emme-projektin tietokanta. Valmassa osamalleilla on omat pankkinsa, tai alueelliset osamallit voivat käyttää yhteistä pankkia.
+- __Emme-skenaario__ (EMME scenario) on Emme-pankkiin tallennettu verkko. Ei pidä sekoittaa Valma-skenaarioon.
 - __Ennusteskenaario__ (forecast scenario) on tulevaa tilannetta kuvaava lähtötietojen yhdistelmä. Ennusteessa mallia käytetään samoilla parametreilla kuin estimoinnissa, mutta eri lähtötiedoilla.
 - __Estimointi__ (estimation) tarkoittaa malliparametrien määrittämistä niin, että malli toistaa mahdollisimman hyvin tutkimusaineistossa havaitun käyttäytymisen.
 - __Hankevaihtoehto__ (project alternative) on vaihtoehto, joka sisältää arvioitavan hankkeen.
@@ -122,21 +122,21 @@ Dokumentaatiossa ja mallin käytössä käytettyjä käsitteitä. Suluissa on en
 - __Logsum__ on vaihtoehtojen eksponentoitujen hyötyjen summan logaritmi. Se yhdistää kaikkien vaihtoehtojen hyödyn yhdeksi luvuksi, ja sitä käytetään saavutettavuuden mittarina.
 - __Malli__ (model) on matemaattinen kuvaus järjestelmästä, tässä Suomen liikkumisesta ja kuljetuksista.
 - __Mallijärjestelmä__ (model system) on useiden mallien yhdistelmä, joka kuvaa monimutkaista kokonaisuutta.
-- __OMX__ (Open Matrix) on VALMAssa matriiseille käytetty tiedostomuoto.
-- __Osamalli__ (sub-model) on yksi VALMAn maantieteellisistä osista (`koko_suomi`, `uusimaa`, `lounais_suomi`, `ita_suomi`, `pohjois_suomi`), joilla kullakin on oma aluejakonsa ja verkkonsa.
+- __OMX__ (Open Matrix) on Valmassa matriiseille käytetty tiedostomuoto.
+- __Osamalli__ (sub-model) on yksi Valman maantieteellisistä osista (`koko_suomi`, `uusimaa`, `lounais_suomi`, `ita_suomi`, `pohjois_suomi`), joilla kullakin on oma aluejakonsa ja verkkonsa.
 - __Palvelutaso__ (level of service, LOS) kuvaa alueiden välisiä matka-aikoja, kustannuksia ja etäisyyksiä.
 - __Parametri__ (parameter) on mallin muuttujan kerroin, joka määritetään estimoinnissa.
 - __Pesitetty logit-malli__ (nested logit) on logit-mallin muunnelma, jossa toisiinsa korreloivat vaihtoehdot ryhmitellään samaan haaraan.
 - __Pitkien matkojen malli__ (long-distance model) on henkilöliikenteen mallin osa, joka kattaa työasiamatkat, yön yli -matkat ja ulkomaanmatkat koko Suomessa.
-- __Saavutettavuus__ (accessibility) kuvaa, kuinka helposti kohteet ovat saavutettavissa. VALMAssa saavutettavuutta mitataan yleensä logsumeilla.
+- __Saavutettavuus__ (accessibility) kuvaa, kuinka helposti kohteet ovat saavutettavissa. Valmassa saavutettavuutta mitataan yleensä logsumeilla.
 - __Sentroidi__ (centroid) on sijoittelualuetta edustava solmu. Matkat alkavat ja päättyvät sentroideihin.
-- __Sijoittelu__ (assignment) eli reitinvalinta on mallin vaihe, jossa kysyntä sijoitellaan verkolle. VALMA käyttää sijoitteluun OpenPaths EMMEä.
+- __Sijoittelu__ (assignment) eli reitinvalinta on mallin vaihe, jossa kysyntä sijoitellaan verkolle. Valma käyttää sijoitteluun OpenPaths EMMEä.
 - __Sijoittelualue__ (zone) on mallin perusalueyksikkö. Jokaista sijoittelualuetta edustaa verkossa yksi sentroidi.
 - __Sijoitteluluokka__ (assignment class) on yhdessä sijoiteltava kysynnän ryhmä, esimerkiksi polttomoottoriautot (`icev`) tai joukkoliikenne (`transit`).
 - __Skenaario__ (scenario) on käyttöliittymässä malliajo: verkon, aluetietojen, hintadatan ja ajoasetusten yhdistelmä, joka tuottaa yhden tulosjoukon.
 - __Solmu__ (node) on verkon piste, esimerkiksi risteys tai pysäkki.
 - __Syöttöalue__ (input zone) on aluetietotiedoston alue. Syöttöalueet aggregoidaan kunkin osamallin sijoittelualueiksi tiedoston kohdistussarakkeiden avulla.
-- __Tavaraliikenteen malli__ (freight model) on VALMAn osa, joka mallintaa tavarankuljetuksia hyödykeryhmittäin.
+- __Tavaraliikenteen malli__ (freight model) on Valman osa, joka mallintaa tavarankuljetuksia hyödykeryhmittäin.
 - __Toissijainen matkakohde__ (secondary destination) on kiertomatkan lisäpysähdys, esimerkiksi työpaikalta tehty työasiamatka.
 - __Validointi__ (validation) tarkoittaa mallin tulosten vertaamista riippumattomaan havaintoaineistoon sen varmistamiseksi, että malli antaa oikeita tuloksia nykytilanteessa. Validoinnissa käytettyä aineistoa ei saa olla käytetty estimoinnissa.
 - __Vastus__ (impedance) kuvaa matkan haittoja matkustajalle, kuten etäisyyttä, matka-aikaa ja kustannusta. Alueiden väliset vastukset tallennetaan palvelutasomatriiseihin.

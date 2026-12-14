@@ -3,7 +3,7 @@ nav_order: 0
 sort: 0
 title: Etusivu
 ---
-# Valtakunnallisen liikennemallijärjestelmän (VALMA) yleiskuvaus
+# Valtakunnallisen liikennemallijärjestelmän (Valma) yleiskuvaus
 
 Valtakunnallinen liikenteen mallijärjestelmä sisältää liikkumis- ja kuljetusvalintojen mallit sekä ajoneuvokantamallin. Liikennemallit tarjoavat systemaattisen tavan tutkia liikkumis- ja kuljetusvalintoja ja niihin vaikuttavia taustatekijöitä. Mallien avulla voidaan kuvata erilaisten toimenpiteiden vaikutuksia saavutettavuuteen, liikenteen kysyntään ja päästöihin. Liikennemallit mahdollistavat myös skenaariotarkastelut, joissa tarkastellaan, miten tietyn tai tiettyjen tekijöiden muutos vaikuttaa liikenteen määriin ja vaikutuksiin. Muutos voi liittyä esimerkiksi väestökehitykseen, maankäytön muutoksiin, talouskehitykseen tai itse liikennejärjestelmään. Skenaariotarkasteluiden kautta liikennemallit tarjoavat ymmärrystä vaikutusten mittaluokista siitä huolimatta, että ne harvemmin täsmällisesti toteutuvat.
 
@@ -35,7 +35,7 @@ Raskaiden ajoneuvojen ennustemalli muodostuu samalla periaatteella teknisestä k
 
 ## Mallijärjestelmän rakenne ja käyttö
 
-Mallijärjestelmä käyttää verkkomallinnukseen ja sijoitteluihin Bentleyn [OpenPaths EMME](https://www.bentley.com/software/openpaths/) -ohjelmistoa. Kysyntämallit ajetaan Pythonilla käyttäen EMMEn mukana asentuvaa Python-ympäristöä. Osassa mallin koodia ja käyttöliittymää mallista käytetään myös nimeä __LEM__. Tässä dokumentaatiossa käytetään nimeä VALMA.
+Mallijärjestelmä käyttää verkkomallinnukseen ja sijoitteluihin Bentleyn [OpenPaths EMME](https://www.bentley.com/software/openpaths/) -ohjelmistoa. Kysyntämallit ajetaan Pythonilla käyttäen EMMEn mukana asentuvaa Python-ympäristöä. Osassa mallin koodia ja käyttöliittymää mallista käytetään myös nimeä __LEM__. Tässä dokumentaatiossa käytetään nimeä Valma.
 
 Mallijärjestelmää voidaan käyttää esimerkiksi
 - tie-, rata- ja joukkoliikenneinvestointien arviointiin
