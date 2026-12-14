@@ -43,6 +43,16 @@ Sovellus asentuu käyttäjän `AppData`-kansioon: itse sovellus kansioon `AppDat
 
 Kun sovellus käynnistetään ensimmäisen kerran, se yrittää löytää koneelta EMME-asennuksen ja sen Python-tulkin. Jos Python-polkua ei löydy automaattisesti, aseta se projektiasetusten kohtaan *Emme Python v311* (ks. [Mallijärjestelmän käyttö](mallijarjestelman_kaytto.md)). Tulkki on yleensä `%EMMEPATH%\Python311\python.exe`.
 
+## VALMA-mallijärjestelmän versio
+
+Mallijärjestelmästä on olemassa useita versioita. Versiot sisältävät pieniä muutoksia mallin parametreihin, joten yhdessä projektin kaikissa skenaarioissa tulee olla käytössä sama malliversio.
+
+Malliversioiden numerointi tulostuu malliajon lokotiedostoon. Se noudattaa seuraavaa järjestystä.
+
+Y.Y.*Y*  Pienet muutokset, jotka eivät vaadi käyttäjältä muutoksia malliajoon.
+Y.*Y*.Y  Muutokset, joissa käyttöliittymä tai mallin lähtötiedot on tarpeen päivittää.
+*Y*.Y.Y  Kokonaan uusi malliversio, jolla tuotettavat analyysit poikkeavat merkitsevästi aiemmista versioista.
+
 ## VALMA-mallijärjestelmän asennus
 
 Mallijärjestelmä koostuu mallijärjestelmän repositorion `Scripts`-kansion Python-skripteistä. Mallijärjestelmän voi asentaa kahdella tavalla.
