@@ -5,11 +5,11 @@ sort: 2
 
 # Mallijärjestelmän käyttö
 
-Tässä ohjeessa kerrotaan, mistä löydät materiaalit malliajoihin ja miten suoritat ajoja VALMA-käyttöliittymällä.
+Tässä ohjeessa kerrotaan, mistä löydät materiaalit malliajoihin ja miten suoritat ajoja Valma-käyttöliittymällä.
 
 ## Valmistelu
 
-1. Lataa malliajon tiedot [Sharefilestä](https://traficom.sharefile.eu/home/shared) VALMA-lahtotiedot kansiosta.
+1. Lataa malliajon tiedot [Sharefilestä](https://traficom.sharefile.eu/home/shared) Valma-lahtotiedot kansiosta.
    Pyydä pääsyoikeutta [Traficomilta](https://traficom.fi/fi/liikennejarjestelma/liikenteen-analyysit-ja-ennusteet/valtakunnallinen-liikennemallijarjestelma-valma).
    Tarkempia tietoja näistä löytyy [Lähtötietojen kuvauksesta](malliajon_lahtotiedot.md)
    - Baseline_data: lähtökysyntämatriisit (zip.) alueellisiin osamalliajoihin.
@@ -53,12 +53,12 @@ Tässä ohjeessa kerrotaan, mistä löydät materiaalit malliajoihin ja miten su
      jossa on ulkomaille suuntautuva ja ulkomailta saapuva henkilöliikenteen vuorokausikysyntä.
      Jos tiedosto puuttuu, ulkomaanmatkat jäävät pois pitkien matkojen mallista ilman virheilmoitusta.
 
-3. Luo resurssinhallintaasi projektikansio, jonne VALMA-ajo tallentaa käyttöliittymän projektin asetukset, EMME-projektin ja mallitulokset.
+3. Luo resurssinhallintaasi projektikansio, jonne Valma-ajo tallentaa käyttöliittymän projektin asetukset, EMME-projektin ja mallitulokset.
    Projektikansiossa ei tarvitse olla sisältöä.
    
-## VALMA-projekti
+## Valma-projekti
 
-1. Avaa käyttöliittymä, luo uusi VALMA-projekti ja määrittele sen asetukset:
+1. Avaa käyttöliittymä, luo uusi Valma-projekti ja määrittele sen asetukset:
    - Nimeä projektisi.
    - Valitse projektikansioksi resurssinhallintaasi tallentamasi kansio. Tämän ei tarvitse olla samanniminen kuin projekti.
    - Tarkista kohta Emme Python v311. Siinä tulee olla EMMEn Python-tulkin polku, yleensä `%EMMEPATH%\Python311\python.exe`.
@@ -75,7 +75,7 @@ Tässä ohjeessa kerrotaan, mistä löydät materiaalit malliajoihin ja miten su
    yksittäiselle skenaariolle skenaarion kohdassa _Skenaariokohtaiset yliajot_.
    Kalibrointitiedostot ovat projektiasetuksia, joten ne koskevat kaikkia projektin skenaarioita.
 
-   Kun olet luonut uuden VALMA-projektin, projektikansioon syntyy myös uusi Emme-projekti `<projektikansio>\<projektin nimi>\<projektin nimi>.emp`.
+   Kun olet luonut uuden Valma-projektin, projektikansioon syntyy myös uusi Emme-projekti `<projektikansio>\<projektin nimi>\<projektin nimi>.emp`.
 
 3. Luo seuraavaksi vähintään yksi Emme-pankki valitsemalla _Luo Emmepankki_. Valitse osamalli ja skenaarioiden lukumäärä.
    Osamallin valinta vaikuttaa tässä vaiheessa vain Emme-pankin otsikkoon ja kokoon.
@@ -111,7 +111,7 @@ Tässä ohjeessa kerrotaan, mistä löydät materiaalit malliajoihin ja miten su
 
 ## Emme-projektin ja -pankin tiedot
 
-VALMA ajaa sijoittelunsa Emme-projektissa. Emme-projekti (`.emp`-tiedosto) sisältää yhden tai useamman Emme-pankin (emmebank),
+Valma ajaa sijoittelunsa Emme-projektissa. Emme-projekti (`.emp`-tiedosto) sisältää yhden tai useamman Emme-pankin (emmebank),
 ja jokainen pankki sisältää yhden tai useamman Emme-skenaarion.
 Kukin verkkovaihtoehto (esimerkiksi ennustevuosi tai hankevaihtoehto) tallennetaan omaksi Emme-skenaariokseen osamallin pankkiin.
 Usein on käytännöllistä luoda yksi Emme-projekti tarkastelua kohden ja koota siihen kaikki tarkastelun skenaariot (esimerkiksi nykytila ja vaihtoehdot).
@@ -157,11 +157,11 @@ Poikkeuksena ovat linkkien ekstra-attribuutit `@ferry_wait_time` ja `@freight_ga
 
 > HUOM: Jos matriisien tallennusta Emme-pankkiin ei ole valittu (ks. kohta _Lisävalinnat_ alempana),
 > henkilöliikenteen malliajon lopussa __pankista poistetaan kaikki matriisit__, myös ne, joita malli ei ole luonut.
-> Älä säilytä omia matriisejasi pankissa, jota käytetään VALMA-ajoihin.
+> Älä säilytä omia matriisejasi pankissa, jota käytetään Valma-ajoihin.
 
-## VALMA-skenaariot
+## Valma-skenaariot
 
-1. Luo VALMA-skenaario käyttöliittymässä.
+1. Luo Valma-skenaario käyttöliittymässä.
    Voit luoda henkilöliikenteen skenaarion (_Uusi henkilöliikenteen skenaario_) tai tavaraliikenteen skenaarion (_Uusi tavaraliikenteen skenaario_).
    Skenaarion nimessä tulee olla vähintään kolme merkkiä, eikä projektissa saa olla toista samannimistä skenaariota.
    > HUOM: Käyttöliittymän vanhemmilla versioilla luodut erilliset pitkien matkojen skenaariot (tyyppi `long_distance`) eivät näy käyttöliittymässä, kun projekti avataan.
