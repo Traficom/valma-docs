@@ -29,7 +29,7 @@ Autonomistuksen laskenta tehdään zonedata-lähtötietojen avulla, ja se on suo
 ## Ajoneuvokannan ajaminen
 valma-fleet sisältää kaksi erillistä tiedostoa, jotka määrittävät ajossa käytettävät asetukset: *run-config.json* ja *export-config.json*. Repossa on molemmista erillinen .example-versio, jonka rakenne ja sisältö on malliksi oikeanlainen. Kun teet muutoksia tiedostoon, huomioi tallennus ilman .example -osaa, jotta tiedosto luetaan oikein (oletuksena git ei seuraa näitä varsinaisia config -tiedostoja). *run-congig* keskittyy nimensä mukaisesti ajoneuvokanta-ajon parametrien säätämiseen ja *export-config* vastaavasti kannan kehityksen jälkeisten koontitulosten ajamiseen.
 
-Ajomaisen ensivaiheessa tarvittavan *run-config.json* -tiedoston rakenne ja täyttöohjeet on esitetty tällä sivulla, siinä viitatut lähtötiedot (*) parametreineen on eritelty omalla ohjesivullaan (PÄIVITÄ LINKKI)
+Ajomaisen ensivaiheessa tarvittavan *run-config.json* -tiedoston rakenne ja täyttöohjeet on esitetty tällä sivulla, siinä viitatut lähtötiedot (*) parametreineen on eritelty [omalla ohjesivullaan](Ajoneuvokanta_lahtotiedot.md)
 
 | Parametri | Sisältömuoto | Lisätiedot |
 | --- | --- | --- |
@@ -95,4 +95,4 @@ Tässä vaiheessa tulee tarkistaa, että *export-config.json* -tiedosto on täyt
 | COST_ELASTICITY | numero (float) | valma-model-system tulosten pohjalta arvioitu hintajousto henkilöautosuoritteelle. Päivitettävissä tarvittaessa, mutta oletusarvo (-0.43) vastaa VLE 2026 -ajojen aikana havaittua tulosta |
 | MILEAGE_CHANGES | dictionary-rakenne, avain vuosi, arvo eri ajoneuvotyypit suoritteineen | Eri ajoenuvoryhmien (icev, bev, phev) suoritetulokset valma-model-system -ajosta. Käytä koikkia saatavilla olevia poikkileikkausvuosituloksia tarkimman arvion saavuttamiseksi. Vuosia voi olla myös useampi, lisää vastaavaan rakenteen mukaisesti uusia vuosia, kunhan avain on aina kyseinen vuosi! Suoritetulokset tallennetaan numerona (int) ja ne kuvaavat päivän kokonaissuoritetta Suomessa (suoraan valma-model-system -tulosten mukaisesti) |
 
-Kun tiedosto on ajettu ja tallennettu, voidaan ajaa läpi *valma-export.py*. Ajossa kestää n. 5 minuuttia ja tulokset muodostuvat skenaarion tuloskansiossa omaan export-alikansioon. Ajon log-tiedosto muodostuu logs-kansioon muiden lokitiedostojen kanssa. Tulostiedostojen listaus ja sisältö on esitetty erikseen omalla ohjesivullaan LINKKI.
+Kun tiedosto on ajettu ja tallennettu, voidaan ajaa läpi *valma-export.py*. Ajossa kestää n. 5 minuuttia ja tulokset muodostuvat skenaarion tuloskansiossa omaan export-alikansioon. Ajon log-tiedosto muodostuu logs-kansioon muiden lokitiedostojen kanssa. Tulostiedostojen listaus ja sisältö on esitetty erikseen [omalla ohjesivullaan](Ajoneuvokanta_tulostiedostot.md).

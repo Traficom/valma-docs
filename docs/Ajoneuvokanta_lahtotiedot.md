@@ -114,8 +114,6 @@ Tiedosto kuvaa käytettävissä olevat verotasot autoveron ja ajoneuvoveron komp
 **KV**-välilehti kuvaa ajoneuvoveron käyttövoimaosaa muodossa senttiä/päivä/alkava 100 kg. Ensimmäinen sarake kuvaa ajoneuvon käyttövoiman ja toinen sarake keskimääräisen arvion käyttövoiman keskimääräisestä massasta, mitä käytetään mikäli tieto on jonkin auton kohdalla lähtötiedoissa puutteellinen. Arvot esitetään sen jälkeen vuosittain omissa sarakkeissaan.  
 
 **WLTP**-välilehti kuvaa ajoneuvoveron perusosaa muodossa euroa/päivä. Ensimmäisen sarake kuvaa ajoneuvon WLTP-muotoista CO2-tasoa ja jokaiselle vuodelle on oma sarakkeensa. **NEDC**-välilehti on rakenteeltaan vastaava, mutta sitä käytetään autoille, joiden kulutus on ilmoitettu NEDC-muodossa.  
-  
-**MASSA**-välilehti kuvaa ajoneuvoveron perusosaa niille autoille, joissa laskenta tapahtuu massan perusteella. Arvo on ilmoitettu muodossa senttiä per päivä vuosittain. A-C sarakkeet kuvaavat, minkä painoluokan autoille tietoa sovelletaan. 
 
 ### Copert_TEMPLATE.xlsx
 Kuvaa COPERT-lähtötietojen rakennetta malliksi. Kategoria, käyttövoima, segmentti ja päästöluokkatiedot tulostetaan COPERT-tiedostoon vastaavassa järjestyksessä mallitiedoston kanssa. Mallitiedoston ulkopuolelle jäävät yhdistelmät tulostetaan erilliselle _EXTRA -välilehdelle COPERT-tuloksissa.
