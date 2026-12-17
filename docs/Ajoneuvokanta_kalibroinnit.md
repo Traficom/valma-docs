@@ -7,6 +7,7 @@ parent: Ajoneuvokannan mallin ohjeistus
 Tällä sivulla esitellään ajoneuvokannan malliparametrit ja kalibrointitulokset.
 
 ## Ajoneuvojen sijoittelumalli
+
 | Parametri | Arvo | Selite | Kalibrointitermi |
 | --- | --- | --- | --- |
 | ASC_DIESEL | -0.927084 | | |
